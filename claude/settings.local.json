@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(~/.claude/**)",
+      "Read(*)",
+      "Write(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "Skill(list-mr-details)",
+      "Skill(post-mr-comments)",
+      "Task(code-reviewer-java)",
+      "Task(code-reviewer-python)",
+      "Task(code-reviewer-javascript)",
+      "Task(cr-report-critic)",
+      "Task(code-task-executor)",
+      "Bash(~/.claude/skills/list-mr-details/scripts/get_mr_detail.sh:*)",
+      "Bash(~/.claude/skills/post-mr-comments/post_comment.sh:*)",
+      "Bash(~/.claude/skills/feishu-doc-read/run.sh:*)",
+      "Bash(~/.claude/skills/feishu-doc-write/run.sh:*)",
+      "Bash(cat:*)",
+      "Bash(git:*)",
+      "Bash(mkdir:*)",
+      "Bash(bash:*)",
+      "Bash(python:*)",
+      "Bash(chmod:*)",
+      "Bash(lsof:*)",
+      "Bash(find:*)",
+      "Bash(xargs cat:*)",
+      "Skill(feishu-doc-read)",
+      "Skill(feishu-doc-write)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

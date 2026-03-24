@@ -1,0 +1,34 @@
+{
+  "name": "java-class-comment",
+  "version": "1.0.0",
+  "description": "为Java类生成标准的Javadoc注释",
+  "main": "skill.js",
+  "scripts": {
+    "start": "node skill.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "java",
+    "javadoc",
+    "comment",
+    "code-generation",
+    "claude-skill"
+  ],
+  "author": "zhangchi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://codeup.aliyun.com/6189f099041d450d2c253abc/tech/ai-code-review"
+  },
+  "claude-skill": {
+    "name": "java-class-comment",
+    "description": "为Java类生成标准的Javadoc注释，包括@Author、@Date和@Version标签",
+    "category": "code-generation",
+    "tags": ["java", "javadoc", "comment", "automation"]
+  }
+}

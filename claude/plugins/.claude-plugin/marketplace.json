@@ -1,0 +1,15 @@
+{
+  "name": "xm-marketplace",
+  "owner": {
+    "name": "XM Team",
+    "email": "peng.tang@summerfarm.net"
+  },
+  "description": "夏目团队 Claude Code 插件市场",
+  "plugins": [
+    {
+      "name": "memory",
+      "source": "./memory-plugin",
+      "description": "Claude Code 项目记忆系统，自动记录用户偏好、技术决策和功能变更"
+    }
+  ]
+}

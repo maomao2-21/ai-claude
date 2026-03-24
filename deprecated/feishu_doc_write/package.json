@@ -1,0 +1,15 @@
+{
+  "name": "write-to-feishu-doc",
+  "version": "1.0.0",
+  "description": "创建飞书文档并写入Markdown内容",
+  "main": "skill.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["feishu", "docx", "markdown", "claude-code"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0"
+  }
+}
